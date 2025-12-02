@@ -1,0 +1,223 @@
+body {
+  background-color: rgba(255, 201, 167, 0.564);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh; 
+  margin: 0;
+  flex-direction: column;
+}
+
+.cadastro {
+  text-align: center;
+  font-size: 39px;
+  font-family: arial;
+}
+
+.campos {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: auto; 
+  padding-bottom: 30px; 
+  flex-direction: column;
+  gap: 20px;
+  padding: 20px;
+  border: 2px solid black;
+  border-radius: 10px;
+  background-color: #f5f5f5;
+  width: 300px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+.nomes {
+  font-family: arial;
+  font-size: 20px;
+}
+
+.botao1 {
+  margin-top: 40px;
+  height: 40px;
+  border-radius: 8%;
+  font-size: 15px;
+  cursor: pointer;
+  background-color: rgba(224, 167, 176, 0.323);
+  width: 80%; 
+}
+
+.botao2 {
+  height: 40px;
+  border-radius: 8%;
+  font-size: 15px;
+  cursor: pointer;
+  background-color: rgba(224, 167, 176, 0.323);
+  width: 80%; 
+}
+
+.botao1:hover, .botao2:hover {
+  background-color: rgb(208, 171, 171);
+}
+
+.campo_imagem {
+  font-family: arial;
+  margin-left: 26px;
+  font-size: 18px;
+}
+
+/* --- ESTILO DO MODELO DE CRACHÁ --- */
+
+/* O Container do crachá (Fundo branco) */
+/* --- CRACHÁ RETANGULAR (HORIZONTAL) --- */
+/* --- CRACHÁ VERTICAL PREMIUM (COM DETALHES AZUIS) --- */
+
+/* --- CRACHÁ MENOR E MAIS DELICADO --- */
+
+/* --- CRACHÁ AUMENTADO (PROPORCIONAL) --- */
+
+.cracha-container {
+    background-color: white;
+    /* Aumentado de 220px para 260px */
+    width: 260px;
+    /* Aumentado de 350px para 420px */
+    height: 420px; 
+    border-radius: 15px; /* Arredondamento um pouco maior */
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    overflow: hidden;
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-top: 20px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Ajuste proporcional da faixa azul */
+.cracha-topo {
+    background: linear-gradient(135deg, #0061f2 0%, #00c6ff 100%);
+    /* Aumentado de 100px para 120px */
+    height: 120px; 
+    width: 100%;
+    border-bottom-left-radius: 30px;
+    border-bottom-right-radius: 30px;
+    
+    /* Aumentado para empurrar o texto mais para baixo */
+    margin-bottom: 85px; 
+}
+
+/* Ajuste proporcional da foto */
+.cracha-foto {
+    /* Aumentado de 100px para 120px */
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 5px solid white;
+    object-fit: cover;
+    
+    position: absolute;
+    /* Ajustado para centralizar na linha da faixa azul */
+    top: 60px; 
+    left: 50%;
+    transform: translateX(-50%);
+    
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    background-color: #ddd;
+}
+/* Informações */
+.cracha-info {
+    padding: 0 20px;
+    flex-grow: 1; /* Ocupa o resto do espaço */
+}
+
+.cracha-nome {
+    font-size: 24px;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 25px;
+    text-transform: capitalize;
+}
+
+.cracha-funcao {
+    color: #21263ef4; /* Azul combinando com o topo */
+    font-size: 14px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+    display: inline-block;
+    border-bottom: 2px solid #f0f0f0; /* Linha sutil embaixo do cargo */
+    padding-bottom: 5px;
+}
+
+.cracha-idade {
+    font-size: 13px;
+    color: #000000;
+}
+
+/* Rodapézinho para fechar com chave de ouro */
+.cracha-footer {
+    height: 10px;
+    background: #0061f2;
+    width: 100%;
+    margin-top: auto;
+}
+.cracha-label {
+    position: absolute;
+    top: 15px;
+    left: 20px;
+    color: rgba(255, 255, 255, 0.7); /* Branco com transparência */
+    font-size: 10px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 2px; /* Espaço entre as letras (fica chique) */
+    z-index: 20; /* Garante que fique em cima da faixa azul */
+    font-family: 'Verdana', sans-serif;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    padding: 2px 8px;
+    border-radius: 4px;
+}
+.caixa-sucesso {
+    background-color: #d4edda; /* Verde claro */
+    border: 2px solid #28a745; /* Borda verde mais escura */
+    color: #155724;            /* Texto verde escuro */
+    padding: 30px;
+    border-radius: 10px;
+    width: 300px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    font-family: arial;
+    margin-top: 50px;
+}
+/* --- ESTILO DA BARRA DE TOPO --- */
+
+.barra-topo {
+    position: absolute; /* Fixa no topo sem atrapalhar o resto */
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 60px;
+    background-color: #055587; /* Fundo escuro (Cinza quase preto) */
+    display: flex;
+    align-items: center; /* Centraliza o texto verticalmente */
+    padding-left: 30px;  /* Espaço na esquerda */
+    box-shadow: 0 2px 5px rgb(212, 39, 39); /* Sombra embaixo da barra */
+}
+
+.logo {
+    color: white;
+    font-family: 'Arial', sans-serif;
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 1px; /* Espacinho entre as letras */
+}
+
+/* Estilizando o "+" separadamente */
+.destaque-mais {
+    color: #007bff; /* Azul brilhante (mesma cor dos detalhes do crachá) */
+    font-size: 35px; /* Bem grande */
+    font-weight: 900; /* Super negrito */
+    vertical-align: middle; /* Alinha certinho com o texto */
+    margin-left: 2px;
+    
+    /* Um charminho extra: Sombra azulada no + (efeito neon leve) */
+    text-shadow: 0 0 5px rgba(0, 123, 255, 0.5); 
+}

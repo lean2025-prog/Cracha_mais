@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Gerador de crachá</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <body>
+    
+    <header class="barra-topo">
+        <div class="logo">
+            Crachá <span class="destaque-mais">+</span>
+        </div>
+    </header>
+    
+
+    ...
+
+    <h2 class="cadastro">Gerar Crachá</h2>
+
+    <div class="campos">
+        
+        <div class="campo">
+            <label for=inputNome class="nomes">Nome:</label>
+            <input type="text" id="inputNome" placeholder="Ex: Ana Souza">
+        </div>
+
+        <div class="campo">
+            <label for=inputIdade class="nomes">Idade:</label>
+            <input type="number" id="inputIdade" placeholder="Ex: 25">
+        </div>
+
+        <div class="campo">
+            <label for=inputFuncao class="nomes">Função:</label>
+            <input type="text" id="inputFuncao" placeholder="Ex: Desenvolvedora">
+        </div>
+
+        <div class="campo_imagem">
+            <label>Foto do Perfil:</label>
+            <input type="file" id="foto" accept="image/*">
+        </div>
+
+        <button onclick="criarUsuario()" class="botao1">Exibir Detalhes</button>
+        
+        <button onclick="CadastrarUsuario()" class="botao2">Salvar</button>
+
+    </div> 
+    
+    <div id="resultado"></div>
+    
+    <script src="usuario.js"></script>
+</body>
+</html>
